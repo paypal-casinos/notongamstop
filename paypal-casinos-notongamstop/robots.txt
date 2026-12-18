@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /notongamstop/go/
+
+Sitemap: https://paypal-casinos.github.io/notongamstop/sitemap.xml
